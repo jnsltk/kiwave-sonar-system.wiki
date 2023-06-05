@@ -1,13 +1,3 @@
-Table of contents
-
-- [GUI Design](https://git.chalmers.se/courses/dit113/2023/group-13/kiwi/-/wikis/GUI-Design)   
- - [List of requirements](https://git.chalmers.se/courses/dit113/2023/group-13/kiwi/-/wikis/List-of-requirements)
-  - [Sprint #0 Delivery](https://git.chalmers.se/courses/dit113/2023/group-13/kiwi/-/wikis/Sprint-%230-Delivery)
-  - [Sprint #1 Delivery](https://git.chalmers.se/courses/dit113/2023/group-13/kiwi/-/wikis/Sprint-%231-Delivery)
-  - [Sprint #2 Delivery](https://git.chalmers.se/courses/dit113/2023/group-13/kiwi/-/wikis/Sprint-%232-Delivery)
-  - [Sprint #3 Delivery](https://git.chalmers.se/courses/dit113/2023/group-13/kiwi/-/wikis/Sprint-%233-Delivery)
-  - [Team Agreement](https://git.chalmers.se/courses/dit113/2023/group-13/kiwi/-/wikis/Team-Agreement)
-
 ## About the project
 
 The purpose of this project is to monitor an area or a sector of an area. The intended use case of the project is primarily home security, where the sonar system would act as a "tripwire" to detect moving objects that are not permitted to be within a certain area. The project makes use of 3 sensors. Two ultrasonic sensors, one temperature sensor, and one actuator,
